@@ -1,59 +1,112 @@
-# MiroslavSec
-
-**SOC / Purple** — labs you can replay, not just screenshots.
-
-Each block pairs **what you run** with **what defenders should notice**.
-
-<p>
+<p align="center">
   <a href="https://ui-west3.github.io/SOC-Analyst-Training-Lab/">
-    <img src="https://img.shields.io/badge/Portfolio-Live_site-00d4ff?style=for-the-badge" alt="Portfolio site">
+    <img src="https://ui-west3.github.io/SOC-Analyst-Training-Lab/assets/banner.png" alt="MiroslavSec" width="100%">
   </a>
-  <a href="https://github.com/ui-west3/SOC-Analyst-Training-Lab">
-    <img src="https://img.shields.io/github/stars/ui-west3/SOC-Analyst-Training-Lab?style=for-the-badge&color=8b5cf6" alt="Stars">
+</p>
+
+<p align="center">
+  <strong>Same object. Two viewpoints.</strong><br>
+  Run it in a lab you own. Keep the signal. Write the line a defender would keep.
+</p>
+
+<p align="center">
+  <a href="https://ui-west3.github.io/SOC-Analyst-Training-Lab/">
+    <img src="https://img.shields.io/badge/site-live-00d4ff?style=for-the-badge" alt="Live site">
   </a>
-  <a href="https://tryhackme.com/p/MiroslavSEC">
-    <img src="https://img.shields.io/badge/TryHackMe-SOC_Level_1-2cb67d?style=for-the-badge" alt="TryHackMe SOC Level 1">
+  <a href="https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html">
+    <img src="https://img.shields.io/badge/museum-certs-e040fb?style=for-the-badge" alt="Certification museum">
+  </a>
+  <a href="https://www.credly.com/users/miroslavsec">
+    <img src="https://img.shields.io/badge/Credly-miroslavsec-ff6a00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly">
   </a>
   <a href="https://www.youtube.com/@MiroslavSec1">
-    <img src="https://img.shields.io/badge/YouTube-Labs-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+    <img src="https://img.shields.io/badge/YouTube-labs-ff0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
   </a>
+  <a href="https://tryhackme.com/p/MiroslavSEC">
+    <img src="https://img.shields.io/badge/TryHackMe-MiroslavSEC-2cb67d?style=for-the-badge" alt="TryHackMe">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-01--06-2cb67d?style=flat-square" alt="Linux 01-06">
+  <img src="https://img.shields.io/badge/Nmap-01--06-2cb67d?style=flat-square" alt="Nmap 01-06">
+  <img src="https://img.shields.io/badge/Hydra-00--03-2cb67d?style=flat-square" alt="Hydra 00-03">
+  <img src="https://img.shields.io/badge/Hashcat-01--02-2cb67d?style=flat-square" alt="Hashcat 01-02">
+  <img src="https://img.shields.io/badge/SQLi-lab_00-2cb67d?style=flat-square" alt="SQLi lab 00">
+  <img src="https://img.shields.io/badge/John-in_repo-00d4ff?style=flat-square" alt="John in repo">
+  <img src="https://img.shields.io/badge/Wireshark-in_repo-00d4ff?style=flat-square" alt="Wireshark in repo">
+  <img src="https://img.shields.io/badge/Wazuh-next-e040fb?style=flat-square" alt="Wazuh next">
+  <img src="https://img.shields.io/badge/BTJA-in_progress-ff6a00?style=flat-square" alt="BTJA in progress">
 </p>
 
 ---
 
-### Now
+## Two rooms
 
-- **THM SOC Level 1** — completed
-- **Blue track** — HTTP brute-force triage (analyst view, not the attack demo)
-- **Daily** TryHackMe · **weekly** lab recordings
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Portfolio
+### Training Lab
+The public shelf. One tool, one folder, the command that was actually run, and what the other chair should notice.
 
-**[SOC Analyst Training Lab](https://github.com/ui-west3/SOC-Analyst-Training-Lab)** · [live site](https://ui-west3.github.io/SOC-Analyst-Training-Lab/) · [cert museum](https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html)
+**Closed:** Linux hardening, Nmap, Hydra, Hashcat, SQLi lab 00.  
+**In the repo:** John, Wireshark on the same SQLi scene.  
+**Next signal:** one Wazuh alert.
 
-| Track | Status |
-|:------|:-------|
-| Linux hardening | Done (UFW, SSH, Fail2Ban, automation) |
-| Nmap · Hydra · Hashcat | Video blocks published |
-| Defensive Blue | Lab 01 in repo — SOC ticket workflow |
-| SIEM / Windows | Next after triage evidence |
+[Open the site](https://ui-west3.github.io/SOC-Analyst-Training-Lab/) · [repo](https://github.com/ui-west3/SOC-Analyst-Training-Lab)
 
-### How I work
+</td>
+<td width="50%" valign="top">
+
+### Parallax
+A SOC floor you can sit. Pick a day or night shift, work the queue, write the ticket. The Academy and tool courses live next to that floor: Nmap, Gobuster, curl, Burp, Wireshark, Wi-Fi, and an introductory Sliver room, with checked answers and labs you download.
+
+[Open the repo](https://github.com/ui-west3/parallax)
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Right now the live study is Centri <strong>BTJA</strong>. The lab journal moves when a folder is finished, not when a video is.</sub></p>
+
+---
+
+## Shelf
+
+<table>
+<tr>
+<td width="28%" align="center" valign="middle">
+
+<a href="https://www.credly.com/users/miroslavsec">
+  <img src="https://ui-west3.github.io/SOC-Analyst-Training-Lab/assets/certifications/cisco-ethical-hacker-badge-2026-09-10.png" width="180" alt="Cisco Networking Academy — Ethical Hacker">
+</a>
+
+</td>
+<td width="72%" valign="top">
+
+| | |
+|---|---|
+| **TryHackMe** | SOC Level 1 · Cyber Security 101 |
+| **Cisco Networking Academy** | Introduction to Cybersecurity · Network Defense · Ethical Hacker course |
+| **Centri** | OSINT · Network Analysis · Dark Web Operations |
+| **In progress** | Blue Team Junior Analyst |
+
+The long shelf, with dates and the honest labels, is the [certification museum](https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html). Vendor badges sit on [Credly](https://www.credly.com/users/miroslavsec).
+
+</td>
+</tr>
+</table>
+
+---
+
+## How a lab closes
 
 ```text
-scenario → authorized lab only → reproduce (Red)
-        → detect / harden (Blue) → verify → takeaway + MITRE
+scenario  →  a target you own  →  the command you ran
+         →  one artifact       →  the line a defender keeps
 ```
 
-### Links
+Walkthroughs are on [YouTube](https://www.youtube.com/@MiroslavSec1) for the closed blocks. LinkedIn is [here](https://www.linkedin.com/in/miroslav-u-7152233b5/).
 
-- Site: [ui-west3.github.io/SOC-Analyst-Training-Lab](https://ui-west3.github.io/SOC-Analyst-Training-Lab/)
-- YouTube: [@MiroslavSec1](https://www.youtube.com/@MiroslavSec1)
-- TryHackMe: [MiroslavSEC](https://tryhackme.com/p/MiroslavSEC)
-- LinkedIn: [miroslav-u](https://www.linkedin.com/in/miroslav-u-7152233b5/)
-
-<p align="left">
-  <a href="https://tryhackme.com/p/MiroslavSEC">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/MiroslavSEC.png" alt="TryHackMe badge">
-  </a>
-</p>
+<p align="center"><sub>MiroslavSec · local labs only · MIT</sub></p>
