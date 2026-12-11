@@ -89,7 +89,7 @@ A SOC floor you can sit. Pick a day or night shift, work the queue, write the ti
 |---|---|
 | **TryHackMe** | SOC Level 1 · Cyber Security 101 |
 | **Cisco Networking Academy** | Introduction to Cybersecurity · Network Defense · Ethical Hacker course |
-| **Centri** | OSINT · Network Analysis · Dark Web · Digital Forensics · Vulnerability Management |
+| **Centri** | OSINT · Network Analysis · Dark Web · Forensics · Vuln Management · Threat Hunting |
 | **In progress** | Blue Team Junior Analyst |
 
 The long shelf, with dates and the honest labels, is the [certification museum](https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html). Vendor badges sit on [Credly](https://www.credly.com/users/miroslavsec).
