@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/John-in_repo-00d4ff?style=flat-square" alt="John in repo">
   <img src="https://img.shields.io/badge/Wireshark-in_repo-00d4ff?style=flat-square" alt="Wireshark in repo">
   <img src="https://img.shields.io/badge/Wazuh-next-e040fb?style=flat-square" alt="Wazuh next">
-  <img src="https://img.shields.io/badge/BTJA-in_progress-ff6a00?style=flat-square" alt="BTJA in progress">
+  <img src="https://img.shields.io/badge/BTJA-earned-2cb67d?style=flat-square" alt="BTJA earned">
 </p>
 
 ---
@@ -68,7 +68,7 @@ A SOC floor you can sit. Pick a day or night shift, work the queue, write the ti
 </tr>
 </table>
 
-<p align="center"><sub>Right now the live study is Centri <strong>BTJA</strong>. The lab journal moves when a folder is finished, not when a video is.</sub></p>
+<p align="center"><sub>Centri <strong>Blue Team Junior Analyst</strong> is finished. The lab journal still moves when a folder is finished, not when a video is.</sub></p>
 
 ---
 
@@ -78,8 +78,8 @@ A SOC floor you can sit. Pick a day or night shift, work the queue, write the ti
 <tr>
 <td width="28%" align="center" valign="middle">
 
-<a href="https://www.credly.com/users/miroslavsec">
-  <img src="https://ui-west3.github.io/SOC-Analyst-Training-Lab/assets/certifications/cisco-ethical-hacker-badge-2026-09-10.png" width="180" alt="Cisco Networking Academy — Ethical Hacker">
+<a href="https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html">
+  <img src="https://ui-west3.github.io/SOC-Analyst-Training-Lab/assets/certifications/centri-btja-2026-12-11.png" width="100%" alt="Blue Team Junior Analyst, earned 11 December 2026">
 </a>
 
 </td>
@@ -89,8 +89,7 @@ A SOC floor you can sit. Pick a day or night shift, work the queue, write the ti
 |---|---|
 | **TryHackMe** | SOC Level 1 · Cyber Security 101 |
 | **Cisco Networking Academy** | Introduction to Cybersecurity · Network Defense · Ethical Hacker course |
-| **Centri** | OSINT · Network Analysis · Dark Web · Forensics · Vuln Management · Threat Hunting |
-| **In progress** | Blue Team Junior Analyst |
+| **Centri** | Blue Team Junior Analyst · plus the six intro courses |
 
 The long shelf, with dates and the honest labels, is the [certification museum](https://ui-west3.github.io/SOC-Analyst-Training-Lab/certifications.html). Vendor badges sit on [Credly](https://www.credly.com/users/miroslavsec).
 
